@@ -3,5 +3,6 @@ public class Main {
     {
         System.out.println("Hello world!");
         System.out.println("new string1");
+        System.out.println("new string in main");
     }
 }
